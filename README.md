@@ -18,7 +18,7 @@ Forma is a responsive portfolio builder with a live, interactive 3D scene. Edit 
 - Vite
 - Three.js
 - React Three Fiber
-- Drei
+  
 - Lucide React
 
 ## Requirements
